@@ -1,0 +1,2420 @@
+{
+  "version": "4.18.0",
+  "source": "MJML package readmes and component definitions",
+  "tags": {
+    "mj-body": {
+      "description": "This is the starting point of your email. To aid accessibility, MJML automatically adds a div tag as the child of the body, with the following ARIA attributes role=\"article\", aria-roledescription=\"email\" and aria-label=\"EMAIL NAME\", where 'EMAIL NAME' is taken from the content of the mj-title tag. The lang and dir attributes are also added here, with values taken from the mjml tag.",
+      "attributes": {
+        "width": {
+          "accepts": "px",
+          "description": "email width",
+          "default": "600px"
+        },
+        "background-color": {
+          "accepts": "CSS color formats",
+          "description": "the general background color",
+          "default": ""
+        },
+        "css-class": {
+          "accepts": "string",
+          "description": "class name, added to the root HTML element created",
+          "default": ""
+        }
+      }
+    },
+    "mj-head": {
+      "description": "",
+      "attributes": {}
+    },
+    "mj-attributes": {
+      "description": "Inside the mj-attributes tag, you can cite other MJML components, like mj-text for example, to override the default settings for that component.",
+      "attributes": {}
+    },
+    "mj-breakpoint": {
+      "description": "Allows you to control at what width the layout should change from the desktop/mobile view to the desktop one.",
+      "attributes": {
+        "width": {
+          "accepts": "px",
+          "description": "breakpoint's value",
+          "default": ""
+        }
+      }
+    },
+    "mj-html-attributes": {
+      "description": "Allows you to add custom attributes on any HTML tag within the generated HTML, using CSS selectors.",
+      "attributes": {}
+    },
+    "mj-font": {
+      "description": "Imports external fonts and is only applied if the template uses the font.",
+      "attributes": {
+        "name": {
+          "accepts": "string",
+          "description": "name of the font",
+          "default": ""
+        },
+        "href": {
+          "accepts": "string",
+          "description": "URL of a hosted CSS file",
+          "default": ""
+        }
+      }
+    },
+    "mj-preview": {
+      "description": "This tag allows you to set the preview text that will be displayed in the inbox of the recipient.",
+      "attributes": {}
+    },
+    "mj-style": {
+      "description": "Allows you to set CSS styles that will be applied to your MJML document as well as the outputted HTML.",
+      "attributes": {
+        "inline": {
+          "accepts": "string",
+          "description": "set to inline to inline styles",
+          "default": ""
+        }
+      }
+    },
+    "mj-title": {
+      "description": "Defines the document's title by populating the title tag. This can be shown in the browsers title bar in some cases.",
+      "attributes": {}
+    },
+    "mj-hero": {
+      "description": "Displays a hero image and behaves like an mj-section tag with a single mj-column tag.",
+      "attributes": {
+        "mode": {
+          "accepts": "string",
+          "description": "fluid-height or fixed-height",
+          "default": "fluid-height"
+        },
+        "height": {
+          "accepts": "px %",
+          "description": "hero section height, (required for fixed-height mode)",
+          "default": "0px"
+        },
+        "background-url": {
+          "accepts": "string",
+          "description": "absolute background in URL format",
+          "default": "null"
+        },
+        "background-width": {
+          "accepts": "px %",
+          "description": "width of the image used, mandatory",
+          "default": "inherits parent element width"
+        },
+        "background-height": {
+          "accepts": "px %",
+          "description": "height of the image used, mandatory",
+          "default": ""
+        },
+        "background-position": {
+          "accepts": "string",
+          "description": "CSS values, i.e. left center right + top center bottom",
+          "default": "center center"
+        },
+        "border-radius": {
+          "accepts": "string",
+          "description": "border radius",
+          "default": ""
+        },
+        "container-background-color": {
+          "accepts": "color",
+          "description": "",
+          "default": ""
+        },
+        "inner-background-color": {
+          "accepts": "CSS color formats",
+          "description": "content background color",
+          "default": ""
+        },
+        "inner-padding": {
+          "accepts": "unit(px,%){1,4}",
+          "description": "",
+          "default": ""
+        },
+        "inner-padding-top": {
+          "accepts": "unit(px,%)",
+          "description": "",
+          "default": ""
+        },
+        "inner-padding-left": {
+          "accepts": "unit(px,%)",
+          "description": "",
+          "default": ""
+        },
+        "inner-padding-right": {
+          "accepts": "unit(px,%)",
+          "description": "",
+          "default": ""
+        },
+        "inner-padding-bottom": {
+          "accepts": "unit(px,%)",
+          "description": "",
+          "default": ""
+        },
+        "padding": {
+          "accepts": "px %",
+          "description": "hero padding, supports up to 4 parameters",
+          "default": "0px"
+        },
+        "padding-bottom": {
+          "accepts": "px %",
+          "description": "hero bottom padding",
+          "default": "null"
+        },
+        "padding-left": {
+          "accepts": "px %",
+          "description": "hero left padding",
+          "default": "null"
+        },
+        "padding-right": {
+          "accepts": "px %",
+          "description": "hero right padding",
+          "default": "null"
+        },
+        "padding-top": {
+          "accepts": "px %",
+          "description": "hero top padding",
+          "default": "null"
+        },
+        "background-color": {
+          "accepts": "CSS color formats",
+          "description": "hero background color",
+          "default": "#ffffff"
+        },
+        "vertical-align": {
+          "accepts": "top middle bottom",
+          "description": "content vertical alignment",
+          "default": "top"
+        },
+        "css-class": {
+          "accepts": "string",
+          "description": "class name, added to the root HTML element created",
+          "default": ""
+        }
+      }
+    },
+    "mj-button": {
+      "description": "Displays a customizable button.",
+      "attributes": {
+        "align": {
+          "accepts": "left center right",
+          "description": "horizontal alignment",
+          "default": "center"
+        },
+        "background-color": {
+          "accepts": "CSS color formats",
+          "description": "button background-color",
+          "default": "#414141"
+        },
+        "border-bottom": {
+          "accepts": "string",
+          "description": "CSS border format",
+          "default": ""
+        },
+        "border-left": {
+          "accepts": "string",
+          "description": "CSS border format",
+          "default": ""
+        },
+        "border-radius": {
+          "accepts": "string",
+          "description": "border radius",
+          "default": "3px"
+        },
+        "border-right": {
+          "accepts": "string",
+          "description": "CSS border format",
+          "default": ""
+        },
+        "border-top": {
+          "accepts": "string",
+          "description": "CSS border format",
+          "default": ""
+        },
+        "border": {
+          "accepts": "string",
+          "description": "CSS border format",
+          "default": "none"
+        },
+        "color": {
+          "accepts": "CSS color formats",
+          "description": "text color",
+          "default": "#ffffff"
+        },
+        "container-background-color": {
+          "accepts": "CSS color formats",
+          "description": "button container background color",
+          "default": ""
+        },
+        "font-family": {
+          "accepts": "string",
+          "description": "font name",
+          "default": "Ubuntu, Helvetica, Arial, sans-serif"
+        },
+        "font-size": {
+          "accepts": "px",
+          "description": "text size",
+          "default": "13px"
+        },
+        "font-style": {
+          "accepts": "string",
+          "description": "CSS values, e.g. normal italic oblique",
+          "default": ""
+        },
+        "font-weight": {
+          "accepts": "string",
+          "description": "text thickness",
+          "default": "normal"
+        },
+        "height": {
+          "accepts": "px %",
+          "description": "button height",
+          "default": ""
+        },
+        "href": {
+          "accepts": "string",
+          "description": "URL format",
+          "default": ""
+        },
+        "name": {
+          "accepts": "string",
+          "description": "specify the name attribute for the button link",
+          "default": ""
+        },
+        "title": {
+          "accepts": "string",
+          "description": "tooltip & accessibility",
+          "default": ""
+        },
+        "inner-padding": {
+          "accepts": "px %",
+          "description": "inner button padding, supports up to 4 parameters",
+          "default": "10px 25px"
+        },
+        "letter-spacing": {
+          "accepts": "px em",
+          "description": "letter-spacing",
+          "default": ""
+        },
+        "line-height": {
+          "accepts": "px %",
+          "description": "line-height on link",
+          "default": "120%"
+        },
+        "padding-bottom": {
+          "accepts": "px %",
+          "description": "button container bottom padding",
+          "default": ""
+        },
+        "padding-left": {
+          "accepts": "px %",
+          "description": "button container left padding",
+          "default": ""
+        },
+        "padding-right": {
+          "accepts": "px %",
+          "description": "button container right padding",
+          "default": ""
+        },
+        "padding-top": {
+          "accepts": "px %",
+          "description": "button container top padding",
+          "default": ""
+        },
+        "padding": {
+          "accepts": "px %",
+          "description": "button container padding, supports up to 4 parameters",
+          "default": "10px 25px"
+        },
+        "rel": {
+          "accepts": "string",
+          "description": "specify the rel attribute for the button link",
+          "default": ""
+        },
+        "target": {
+          "accepts": "string",
+          "description": "specify the target attribute for the button link",
+          "default": "_blank"
+        },
+        "text-decoration": {
+          "accepts": "string",
+          "description": "underline/overline/none",
+          "default": "none"
+        },
+        "text-transform": {
+          "accepts": "string",
+          "description": "capitalize/uppercase/lowercase",
+          "default": "none"
+        },
+        "vertical-align": {
+          "accepts": "top bottom middle vertical",
+          "description": "vertical alignment",
+          "default": "middle"
+        },
+        "text-align": {
+          "accepts": "left center right",
+          "description": "text-align button content",
+          "default": ""
+        },
+        "width": {
+          "accepts": "px %",
+          "description": "button width",
+          "default": ""
+        },
+        "css-class": {
+          "accepts": "string",
+          "description": "class name, added to the root HTML element created",
+          "default": ""
+        }
+      }
+    },
+    "mj-column": {
+      "description": "Columns enable you to organize the content of your sections into distinct columns which stack when viewed on a mobile device.",
+      "attributes": {
+        "background-color": {
+          "accepts": "CSS color formats",
+          "description": "background color for a column",
+          "default": ""
+        },
+        "border": {
+          "accepts": "string",
+          "description": "CSS border format",
+          "default": ""
+        },
+        "border-bottom": {
+          "accepts": "string",
+          "description": "CSS border format",
+          "default": ""
+        },
+        "border-left": {
+          "accepts": "string",
+          "description": "CSS border format",
+          "default": ""
+        },
+        "border-radius": {
+          "accepts": "px %",
+          "description": "border radius",
+          "default": ""
+        },
+        "border-right": {
+          "accepts": "string",
+          "description": "CSS border format",
+          "default": ""
+        },
+        "border-top": {
+          "accepts": "string",
+          "description": "CSS border format",
+          "default": ""
+        },
+        "direction": {
+          "accepts": "ltr rtl",
+          "description": "set the display order of direct children",
+          "default": "ltr"
+        },
+        "inner-background-color": {
+          "accepts": "CSS color formats",
+          "description": "inner background color for column; requires a padding",
+          "default": ""
+        },
+        "padding-bottom": {
+          "accepts": "px %",
+          "description": "column bottom padding",
+          "default": ""
+        },
+        "padding-left": {
+          "accepts": "px %",
+          "description": "column left padding",
+          "default": ""
+        },
+        "padding-right": {
+          "accepts": "px %",
+          "description": "column right padding",
+          "default": ""
+        },
+        "padding-top": {
+          "accepts": "px %",
+          "description": "column top padding",
+          "default": ""
+        },
+        "inner-border": {
+          "accepts": "string",
+          "description": "CSS border; requires a padding format",
+          "default": ""
+        },
+        "inner-border-bottom": {
+          "accepts": "string",
+          "description": "CSS border format; requires a padding",
+          "default": ""
+        },
+        "inner-border-left": {
+          "accepts": "string",
+          "description": "CSS border format; requires a padding",
+          "default": ""
+        },
+        "inner-border-radius": {
+          "accepts": "px %",
+          "description": "border radius ; requires a padding",
+          "default": ""
+        },
+        "inner-border-right": {
+          "accepts": "string",
+          "description": "CSS border format; requires a padding",
+          "default": ""
+        },
+        "inner-border-top": {
+          "accepts": "string",
+          "description": "CSS border format; requires a padding",
+          "default": ""
+        },
+        "padding": {
+          "accepts": "px %",
+          "description": "column padding, supports up to 4 parameters",
+          "default": ""
+        },
+        "vertical-align": {
+          "accepts": "top middle bottom",
+          "description": "vertical alignment. Note: middle only applies when all mj-column instances use it",
+          "default": "top"
+        },
+        "width": {
+          "accepts": "px %",
+          "description": "column width",
+          "default": "(100 / number of non-raw elements in section)%"
+        },
+        "css-class": {
+          "accepts": "string",
+          "description": "class name, added to the root HTML element created",
+          "default": ""
+        }
+      }
+    },
+    "mj-divider": {
+      "description": "Displays a horizontal divider that can be customized like a HTML border.",
+      "attributes": {
+        "border-color": {
+          "accepts": "CSS color formats",
+          "description": "divider color",
+          "default": "#000000"
+        },
+        "border-style": {
+          "accepts": "string",
+          "description": "CSS values, e.g. dashed dotted solid",
+          "default": "solid"
+        },
+        "border-width": {
+          "accepts": "px",
+          "description": "divider's border width",
+          "default": "4px"
+        },
+        "container-background-color": {
+          "accepts": "CSS color formats",
+          "description": "inner element background color",
+          "default": ""
+        },
+        "padding": {
+          "accepts": "px %",
+          "description": "divider padding, supports up to 4 parameters",
+          "default": "10px 25px"
+        },
+        "padding-bottom": {
+          "accepts": "px %",
+          "description": "divider bottom padding",
+          "default": ""
+        },
+        "padding-left": {
+          "accepts": "px %",
+          "description": "divider left padding",
+          "default": ""
+        },
+        "padding-right": {
+          "accepts": "px %",
+          "description": "divider right padding",
+          "default": ""
+        },
+        "padding-top": {
+          "accepts": "px %",
+          "description": "divider top padding",
+          "default": ""
+        },
+        "width": {
+          "accepts": "px %",
+          "description": "divider width",
+          "default": "100%"
+        },
+        "align": {
+          "accepts": "left center right",
+          "description": "horizontal alignment",
+          "default": "center"
+        },
+        "css-class": {
+          "accepts": "string",
+          "description": "class name, added to the root HTML element created",
+          "default": ""
+        }
+      }
+    },
+    "mj-group": {
+      "description": "Prevent adjacent mj-column instances from stacking on mobile by wrapping them inside an mj-group tag, keeping them side by side on mobile.",
+      "attributes": {
+        "background-color": {
+          "accepts": "CSS color formats",
+          "description": "background color for a group",
+          "default": ""
+        },
+        "direction": {
+          "accepts": "ltr rtl",
+          "description": "set the display order of direct children",
+          "default": "ltr"
+        },
+        "vertical-align": {
+          "accepts": "string",
+          "description": "CSS values, e.g. middle top bottom",
+          "default": ""
+        },
+        "width": {
+          "accepts": "px %",
+          "description": "group width",
+          "default": "(100 / number of non-raw elements in section)%"
+        },
+        "css-class": {
+          "accepts": "string",
+          "description": "class name, added to the root HTML element created",
+          "default": ""
+        }
+      }
+    },
+    "mj-image": {
+      "description": "Displays a responsive image in your email. It is similar to the HTML tag.",
+      "attributes": {
+        "alt": {
+          "accepts": "string",
+          "description": "image description",
+          "default": "''"
+        },
+        "href": {
+          "accepts": "string",
+          "description": "link to redirect to on click, in URL format",
+          "default": ""
+        },
+        "name": {
+          "accepts": "string",
+          "description": "specify the link name attribute",
+          "default": ""
+        },
+        "src": {
+          "accepts": "string",
+          "description": "image source in URL format",
+          "default": ""
+        },
+        "srcset": {
+          "accepts": "string",
+          "description": "enables to set a different image source based on the viewport, using CSS syntax",
+          "default": ""
+        },
+        "sizes": {
+          "accepts": "string",
+          "description": "set width based on query",
+          "default": ""
+        },
+        "title": {
+          "accepts": "string",
+          "description": "tooltip & accessibility",
+          "default": ""
+        },
+        "rel": {
+          "accepts": "string",
+          "description": "specify the rel attribute",
+          "default": ""
+        },
+        "align": {
+          "accepts": "left center right",
+          "description": "image alignment",
+          "default": "center"
+        },
+        "border": {
+          "accepts": "string",
+          "description": "CSS border format",
+          "default": "0"
+        },
+        "border-bottom": {
+          "accepts": "string",
+          "description": "CSS border format",
+          "default": ""
+        },
+        "border-left": {
+          "accepts": "string",
+          "description": "CSS border format",
+          "default": ""
+        },
+        "border-right": {
+          "accepts": "string",
+          "description": "CSS border format",
+          "default": ""
+        },
+        "border-top": {
+          "accepts": "string",
+          "description": "CSS border format",
+          "default": ""
+        },
+        "border-radius": {
+          "accepts": "px %",
+          "description": "border radius",
+          "default": ""
+        },
+        "container-background-color": {
+          "accepts": "CSS color formats",
+          "description": "inner element background color",
+          "default": ""
+        },
+        "fluid-on-mobile": {
+          "accepts": "boolean",
+          "description": "if true, will be full width on mobile even if width is set",
+          "default": ""
+        },
+        "padding": {
+          "accepts": "px %",
+          "description": "hero padding, supports up to 4 parameters",
+          "default": "10px 25px"
+        },
+        "padding-bottom": {
+          "accepts": "px %",
+          "description": "hero bottom padding",
+          "default": ""
+        },
+        "padding-left": {
+          "accepts": "px %",
+          "description": "hero left padding",
+          "default": ""
+        },
+        "padding-right": {
+          "accepts": "px %",
+          "description": "hero right padding",
+          "default": ""
+        },
+        "padding-top": {
+          "accepts": "px %",
+          "description": "hero top padding",
+          "default": ""
+        },
+        "target": {
+          "accepts": "string",
+          "description": "link target on click",
+          "default": "_blank"
+        },
+        "width": {
+          "accepts": "px",
+          "description": "image width",
+          "default": "inherits parent width"
+        },
+        "height": {
+          "accepts": "px",
+          "description": "image height",
+          "default": "auto"
+        },
+        "max-height": {
+          "accepts": "px %",
+          "description": "specify the maximum height of an image",
+          "default": ""
+        },
+        "font-size": {
+          "accepts": "px",
+          "description": "size of the alt text when image is not rendered",
+          "default": "13px"
+        },
+        "usemap": {
+          "accepts": "string",
+          "description": "reference to image map, be careful, it isn't supported everywhere",
+          "default": ""
+        },
+        "css-class": {
+          "accepts": "string",
+          "description": "class name, added to the root HTML element created",
+          "default": ""
+        }
+      }
+    },
+    "mj-raw": {
+      "description": "Displays raw HTML that is not parsed by the MJML engine. Anything left inside this tag should be raw, responsive HTML. If placed inside the mj-head tag, its content will be added at the end of the HTML tag.",
+      "attributes": {
+        "position": {
+          "accepts": "enum(file-start)",
+          "description": "",
+          "default": ""
+        }
+      }
+    },
+    "mj-section": {
+      "description": "Sections are rows within your email. They will be used to structure the layout.",
+      "attributes": {
+        "background-color": {
+          "accepts": "CSS color formats",
+          "description": "section color",
+          "default": ""
+        },
+        "background-url": {
+          "accepts": "string",
+          "description": "background image, in URL format",
+          "default": ""
+        },
+        "background-repeat": {
+          "accepts": "repeat no-repeat",
+          "description": "set the background image to repeat",
+          "default": "repeat"
+        },
+        "background-size": {
+          "accepts": "string",
+          "description": "CSS values e.g. auto cover contain px % size",
+          "default": "auto"
+        },
+        "background-position": {
+          "accepts": "string",
+          "description": "CSS values, i.e. left center right + top center bottom (see outlook limitations below)",
+          "default": "top center"
+        },
+        "background-position-x": {
+          "accepts": "string",
+          "description": "CSS values, i.e. left center right (see outlook limitations below)",
+          "default": ""
+        },
+        "background-position-y": {
+          "accepts": "string",
+          "description": "CSS values, i.e. top center bottom (see outlook limitations below)",
+          "default": ""
+        },
+        "border": {
+          "accepts": "string",
+          "description": "CSS border format",
+          "default": ""
+        },
+        "border-bottom": {
+          "accepts": "string",
+          "description": "CSS border format",
+          "default": ""
+        },
+        "border-left": {
+          "accepts": "string",
+          "description": "CSS border format",
+          "default": ""
+        },
+        "border-radius": {
+          "accepts": "string",
+          "description": "border radius",
+          "default": ""
+        },
+        "border-right": {
+          "accepts": "string",
+          "description": "CSS border format",
+          "default": ""
+        },
+        "border-top": {
+          "accepts": "string",
+          "description": "CSS border format",
+          "default": ""
+        },
+        "direction": {
+          "accepts": "ltr rtl",
+          "description": "set the display order of direct children",
+          "default": "ltr"
+        },
+        "full-width": {
+          "accepts": "full-width false",
+          "description": "make the section full-width",
+          "default": ""
+        },
+        "padding": {
+          "accepts": "px %",
+          "description": "section padding, supports up to 4 parameters",
+          "default": "20px 0"
+        },
+        "padding-top": {
+          "accepts": "px %",
+          "description": "section top padding",
+          "default": ""
+        },
+        "padding-bottom": {
+          "accepts": "px %",
+          "description": "section bottom padding",
+          "default": ""
+        },
+        "padding-left": {
+          "accepts": "px %",
+          "description": "section left padding",
+          "default": ""
+        },
+        "padding-right": {
+          "accepts": "px %",
+          "description": "section right padding",
+          "default": ""
+        },
+        "text-align": {
+          "accepts": "left center right",
+          "description": "CSS text-align",
+          "default": "center"
+        },
+        "text-padding": {
+          "accepts": "unit(px,%){1,4}",
+          "description": "",
+          "default": "4px 4px 4px 0"
+        },
+        "css-class": {
+          "accepts": "string",
+          "description": "class name, added to the root HTML element created",
+          "default": ""
+        }
+      }
+    },
+    "mj-spacer": {
+      "description": "Displays a blank space, that can be used to separate content.",
+      "attributes": {
+        "border": {
+          "accepts": "string",
+          "description": "",
+          "default": ""
+        },
+        "border-bottom": {
+          "accepts": "string",
+          "description": "",
+          "default": ""
+        },
+        "border-left": {
+          "accepts": "string",
+          "description": "",
+          "default": ""
+        },
+        "border-right": {
+          "accepts": "string",
+          "description": "",
+          "default": ""
+        },
+        "border-top": {
+          "accepts": "string",
+          "description": "",
+          "default": ""
+        },
+        "container-background-color": {
+          "accepts": "CSS color formats",
+          "description": "inner element background color",
+          "default": ""
+        },
+        "padding-bottom": {
+          "accepts": "px %",
+          "description": "bottom padding",
+          "default": ""
+        },
+        "padding-left": {
+          "accepts": "px %",
+          "description": "left padding",
+          "default": ""
+        },
+        "padding-right": {
+          "accepts": "px %",
+          "description": "right padding",
+          "default": ""
+        },
+        "padding-top": {
+          "accepts": "px %",
+          "description": "top padding",
+          "default": ""
+        },
+        "padding": {
+          "accepts": "px %",
+          "description": "spacer padding, supports up to 4 parameters",
+          "default": ""
+        },
+        "height": {
+          "accepts": "px %",
+          "description": "spacer height",
+          "default": "0px"
+        },
+        "css-class": {
+          "accepts": "string",
+          "description": "class name, added to the root HTML element created",
+          "default": ""
+        }
+      }
+    },
+    "mj-text": {
+      "description": "Displays text which can be styled.",
+      "attributes": {
+        "align": {
+          "accepts": "left right center justify",
+          "description": "text-alignment",
+          "default": "left"
+        },
+        "background-color": {
+          "accepts": "color",
+          "description": "",
+          "default": ""
+        },
+        "color": {
+          "accepts": "CSS color formats",
+          "description": "text color",
+          "default": "#000000"
+        },
+        "container-background-color": {
+          "accepts": "CSS color formats",
+          "description": "inner element background color",
+          "default": ""
+        },
+        "font-family": {
+          "accepts": "string",
+          "description": "font",
+          "default": "Ubuntu, Helvetica, Arial, sans-serif"
+        },
+        "font-size": {
+          "accepts": "px",
+          "description": "text size",
+          "default": "13px"
+        },
+        "font-style": {
+          "accepts": "string",
+          "description": "CSS values, e.g. normal italic oblique",
+          "default": ""
+        },
+        "font-weight": {
+          "accepts": "string",
+          "description": "text thickness",
+          "default": ""
+        },
+        "height": {
+          "accepts": "px",
+          "description": "height of the element",
+          "default": ""
+        },
+        "letter-spacing": {
+          "accepts": "px em",
+          "description": "letter spacing",
+          "default": ""
+        },
+        "line-height": {
+          "accepts": "px %",
+          "description": "space between the lines",
+          "default": "1"
+        },
+        "padding-bottom": {
+          "accepts": "px %",
+          "description": "bottom offset",
+          "default": ""
+        },
+        "padding-left": {
+          "accepts": "px %",
+          "description": "left offset",
+          "default": ""
+        },
+        "padding-right": {
+          "accepts": "px %",
+          "description": "right offset",
+          "default": ""
+        },
+        "padding-top": {
+          "accepts": "px %",
+          "description": "top offset",
+          "default": ""
+        },
+        "padding": {
+          "accepts": "px %",
+          "description": "text padding, supports up to 4 parameters",
+          "default": "10px 25px"
+        },
+        "text-decoration": {
+          "accepts": "string",
+          "description": "CSS values, e.g. underline overline none",
+          "default": ""
+        },
+        "text-transform": {
+          "accepts": "string",
+          "description": "CSS values, i.e. capitalize uppercase lowercase none",
+          "default": ""
+        },
+        "vertical-align": {
+          "accepts": "enum(top,bottom,middle)",
+          "description": "",
+          "default": ""
+        },
+        "css-class": {
+          "accepts": "string",
+          "description": "class name, added to the root HTML element created",
+          "default": ""
+        }
+      }
+    },
+    "mj-table": {
+      "description": "Display a data table. It only accepts plain HTML.",
+      "attributes": {
+        "align": {
+          "accepts": "left right center",
+          "description": "table horizontal alignment",
+          "default": "left"
+        },
+        "border": {
+          "accepts": "string",
+          "description": "CSS border format",
+          "default": "none"
+        },
+        "cellpadding": {
+          "accepts": "integer",
+          "description": "space between cells",
+          "default": "0"
+        },
+        "cellspacing": {
+          "accepts": "integer",
+          "description": "space between cell and border",
+          "default": "0"
+        },
+        "container-background-color": {
+          "accepts": "CSS color formats",
+          "description": "inner element background color",
+          "default": ""
+        },
+        "color": {
+          "accepts": "CSS color formats",
+          "description": "text header & footer color",
+          "default": "#000000"
+        },
+        "font-family": {
+          "accepts": "string",
+          "description": "font name",
+          "default": "Ubuntu, Helvetica, Arial, sans-serif"
+        },
+        "font-size": {
+          "accepts": "px",
+          "description": "font size",
+          "default": "13px"
+        },
+        "font-weight": {
+          "accepts": "string",
+          "description": "",
+          "default": ""
+        },
+        "line-height": {
+          "accepts": "px %",
+          "description": "space between lines",
+          "default": "22px"
+        },
+        "padding-bottom": {
+          "accepts": "px %",
+          "description": "bottom padding",
+          "default": ""
+        },
+        "padding-left": {
+          "accepts": "px %",
+          "description": "left padding",
+          "default": ""
+        },
+        "padding-right": {
+          "accepts": "px %",
+          "description": "right padding",
+          "default": ""
+        },
+        "padding-top": {
+          "accepts": "px %",
+          "description": "top padding",
+          "default": ""
+        },
+        "padding": {
+          "accepts": "px %",
+          "description": "outer table padding, supports up to 4 parameters",
+          "default": "10px 25px"
+        },
+        "role": {
+          "accepts": "none presentation",
+          "description": "specify the role attribute",
+          "default": ""
+        },
+        "table-layout": {
+          "accepts": "auto fixed initial inherit",
+          "description": "sets the table layout",
+          "default": "auto"
+        },
+        "vertical-align": {
+          "accepts": "enum(top,bottom,middle)",
+          "description": "",
+          "default": ""
+        },
+        "width": {
+          "accepts": "px % auto",
+          "description": "table width",
+          "default": "100%"
+        },
+        "css-class": {
+          "accepts": "string",
+          "description": "class name, added to the root HTML element created",
+          "default": ""
+        }
+      }
+    },
+    "mj-wrapper": {
+      "description": "Enables you to wrap multiple mj-section tags together. It's especially useful to achieve nested layouts with shared border or background images across sections.",
+      "attributes": {
+        "background-color": {
+          "accepts": "CSS color formats",
+          "description": "section color",
+          "default": ""
+        },
+        "background-url": {
+          "accepts": "string",
+          "description": "background image, in URL format",
+          "default": ""
+        },
+        "background-repeat": {
+          "accepts": "repeat no-repeat",
+          "description": "set the background image to repeat",
+          "default": "repeat"
+        },
+        "background-size": {
+          "accepts": "string",
+          "description": "CSS values e.g. auto cover contain px % size",
+          "default": "auto"
+        },
+        "background-position": {
+          "accepts": "string",
+          "description": "CSS values, i.e. left center right + top center bottom (see outlook limitations below)",
+          "default": "top center"
+        },
+        "background-position-x": {
+          "accepts": "string",
+          "description": "CSS values, i.e. left center right (see outlook limitations below)",
+          "default": ""
+        },
+        "background-position-y": {
+          "accepts": "string",
+          "description": "CSS values, i.e. top center bottom (see outlook limitations below)",
+          "default": ""
+        },
+        "border": {
+          "accepts": "string",
+          "description": "CSS border format",
+          "default": ""
+        },
+        "border-bottom": {
+          "accepts": "string",
+          "description": "CSS border format",
+          "default": ""
+        },
+        "border-left": {
+          "accepts": "string",
+          "description": "CSS border format",
+          "default": ""
+        },
+        "border-radius": {
+          "accepts": "string",
+          "description": "border radius",
+          "default": ""
+        },
+        "border-right": {
+          "accepts": "string",
+          "description": "CSS border format",
+          "default": ""
+        },
+        "border-top": {
+          "accepts": "string",
+          "description": "CSS border format",
+          "default": ""
+        },
+        "direction": {
+          "accepts": "enum(ltr,rtl)",
+          "description": "",
+          "default": "ltr"
+        },
+        "full-width": {
+          "accepts": "full-width false",
+          "description": "applies a vertical gap between child mj-section instances",
+          "default": ""
+        },
+        "padding": {
+          "accepts": "px %",
+          "description": "section padding, supports up to 4 parameters",
+          "default": "20px 0"
+        },
+        "padding-top": {
+          "accepts": "px %",
+          "description": "section top padding",
+          "default": ""
+        },
+        "padding-bottom": {
+          "accepts": "px %",
+          "description": "section bottom padding",
+          "default": ""
+        },
+        "padding-left": {
+          "accepts": "px %",
+          "description": "section left padding",
+          "default": ""
+        },
+        "padding-right": {
+          "accepts": "px %",
+          "description": "section right padding",
+          "default": ""
+        },
+        "text-align": {
+          "accepts": "left center right",
+          "description": "CSS text-align",
+          "default": "center"
+        },
+        "text-padding": {
+          "accepts": "unit(px,%){1,4}",
+          "description": "",
+          "default": "4px 4px 4px 0"
+        },
+        "gap": {
+          "accepts": "px",
+          "description": "make the section full-width",
+          "default": ""
+        },
+        "css-class": {
+          "accepts": "string",
+          "description": "class name, added to the root HTML element created",
+          "default": ""
+        }
+      }
+    },
+    "mj-social": {
+      "description": "Displays calls-to-action for various social networks with their associated logo. You can add multiple social networks using mj-social-element tags.",
+      "attributes": {
+        "align": {
+          "accepts": "left center right",
+          "description": "align content",
+          "default": "center"
+        },
+        "border-radius": {
+          "accepts": "px",
+          "description": "border radius",
+          "default": "3px"
+        },
+        "container-background-color": {
+          "accepts": "CSS color formats",
+          "description": "inner element background color",
+          "default": ""
+        },
+        "color": {
+          "accepts": "CSS color formats",
+          "description": "text color",
+          "default": "#000"
+        },
+        "font-family": {
+          "accepts": "string",
+          "description": "font name",
+          "default": "Ubuntu, Helvetica, Arial, sans-serif"
+        },
+        "font-size": {
+          "accepts": "px",
+          "description": "font size",
+          "default": "13px"
+        },
+        "font-style": {
+          "accepts": "string",
+          "description": "font style",
+          "default": "normal"
+        },
+        "font-weight": {
+          "accepts": "string",
+          "description": "font weight",
+          "default": "normal"
+        },
+        "icon-size": {
+          "accepts": "px %",
+          "description": "icon size (width and height)",
+          "default": "20px"
+        },
+        "icon-height": {
+          "accepts": "percent/px",
+          "description": "icon height, overrides icon-size",
+          "default": "icon-size"
+        },
+        "icon-padding": {
+          "accepts": "px %",
+          "description": "padding around the icon",
+          "default": ""
+        },
+        "inner-padding": {
+          "accepts": "px %",
+          "description": "social network surrounding padding",
+          "default": "null"
+        },
+        "line-height": {
+          "accepts": "px %",
+          "description": "space between lines",
+          "default": "1"
+        },
+        "mode": {
+          "accepts": "horizontal vertical",
+          "description": "direction of social elements",
+          "default": "horizontal"
+        },
+        "padding-bottom": {
+          "accepts": "px %",
+          "description": "bottom padding",
+          "default": ""
+        },
+        "padding-left": {
+          "accepts": "px %",
+          "description": "left padding",
+          "default": ""
+        },
+        "padding-right": {
+          "accepts": "px %",
+          "description": "right padding",
+          "default": ""
+        },
+        "padding-top": {
+          "accepts": "px %",
+          "description": "top padding",
+          "default": ""
+        },
+        "padding": {
+          "accepts": "px %",
+          "description": "social element padding, supports up to 4 parameters",
+          "default": "4px"
+        },
+        "table-layout": {
+          "accepts": "enum(auto,fixed)",
+          "description": "",
+          "default": ""
+        },
+        "text-padding": {
+          "accepts": "px %",
+          "description": "padding around the text",
+          "default": "4px 4px 4px 0"
+        },
+        "text-decoration": {
+          "accepts": "string",
+          "description": "CSS values, e.g. underline overline none",
+          "default": "none"
+        },
+        "vertical-align": {
+          "accepts": "top middle bottom",
+          "description": "vertically align elements",
+          "default": "middle"
+        },
+        "css-class": {
+          "accepts": "string",
+          "description": "class name, added to the root HTML element created",
+          "default": ""
+        },
+        "attribute": {
+          "accepts": "accepts",
+          "description": "description",
+          "default": "default value"
+        },
+        "----------------": {
+          "accepts": "-----------------------",
+          "description": "-------------------------------------------------------------------------------",
+          "default": "--------------------------------------"
+        },
+        "alt": {
+          "accepts": "string",
+          "description": "image alt attribute",
+          "default": "''"
+        },
+        "background-color": {
+          "accepts": "CSS color formats",
+          "description": "icon color",
+          "default": "Each social name has its own default"
+        },
+        "href": {
+          "accepts": "string",
+          "description": "button redirection, in URL format",
+          "default": ""
+        },
+        "icon-position": {
+          "accepts": "left right",
+          "description": "sets the side of the icon",
+          "default": ""
+        },
+        "name": {
+          "accepts": "string",
+          "description": "social network name, see supported list below",
+          "default": ""
+        },
+        "rel": {
+          "accepts": "string",
+          "description": "specify the rel attribute for the link",
+          "default": ""
+        },
+        "sizes": {
+          "accepts": "string",
+          "description": "set icon width based on query",
+          "default": ""
+        },
+        "src": {
+          "accepts": "string",
+          "description": "image source, in URL format",
+          "default": "Each social name has its own default"
+        },
+        "srcset": {
+          "accepts": "string",
+          "description": "enables to set a different image source based on the viewport, using CSS syntax",
+          "default": ""
+        },
+        "target": {
+          "accepts": "string",
+          "description": "link target",
+          "default": "_blank"
+        },
+        "title": {
+          "accepts": "string",
+          "description": "image title attribute",
+          "default": ""
+        }
+      }
+    },
+    "mj-social-element": {
+      "description": "",
+      "attributes": {
+        "align": {
+          "accepts": "enum(left,center,right)",
+          "description": "",
+          "default": "left"
+        },
+        "icon-position": {
+          "accepts": "enum(left,right)",
+          "description": "",
+          "default": "left"
+        },
+        "background-color": {
+          "accepts": "color",
+          "description": "",
+          "default": ""
+        },
+        "color": {
+          "accepts": "color",
+          "description": "",
+          "default": "#000"
+        },
+        "border-radius": {
+          "accepts": "unit(px)",
+          "description": "",
+          "default": "3px"
+        },
+        "font-family": {
+          "accepts": "string",
+          "description": "",
+          "default": "Ubuntu, Helvetica, Arial, sans-serif"
+        },
+        "font-size": {
+          "accepts": "unit(px)",
+          "description": "",
+          "default": "13px"
+        },
+        "font-style": {
+          "accepts": "string",
+          "description": "",
+          "default": ""
+        },
+        "font-weight": {
+          "accepts": "string",
+          "description": "",
+          "default": ""
+        },
+        "href": {
+          "accepts": "string",
+          "description": "",
+          "default": ""
+        },
+        "icon-size": {
+          "accepts": "unit(px,%)",
+          "description": "",
+          "default": ""
+        },
+        "icon-height": {
+          "accepts": "unit(px,%)",
+          "description": "",
+          "default": ""
+        },
+        "icon-padding": {
+          "accepts": "unit(px,%){1,4}",
+          "description": "",
+          "default": ""
+        },
+        "line-height": {
+          "accepts": "unit(px,%,)",
+          "description": "",
+          "default": "1"
+        },
+        "name": {
+          "accepts": "string",
+          "description": "",
+          "default": ""
+        },
+        "padding-bottom": {
+          "accepts": "unit(px,%)",
+          "description": "",
+          "default": ""
+        },
+        "padding-left": {
+          "accepts": "unit(px,%)",
+          "description": "",
+          "default": ""
+        },
+        "padding-right": {
+          "accepts": "unit(px,%)",
+          "description": "",
+          "default": ""
+        },
+        "padding-top": {
+          "accepts": "unit(px,%)",
+          "description": "",
+          "default": ""
+        },
+        "padding": {
+          "accepts": "unit(px,%){1,4}",
+          "description": "",
+          "default": "4px"
+        },
+        "text-padding": {
+          "accepts": "unit(px,%){1,4}",
+          "description": "",
+          "default": "4px 4px 4px 0"
+        },
+        "rel": {
+          "accepts": "string",
+          "description": "",
+          "default": ""
+        },
+        "src": {
+          "accepts": "string",
+          "description": "",
+          "default": ""
+        },
+        "srcset": {
+          "accepts": "string",
+          "description": "",
+          "default": ""
+        },
+        "sizes": {
+          "accepts": "string",
+          "description": "",
+          "default": ""
+        },
+        "alt": {
+          "accepts": "string",
+          "description": "",
+          "default": ""
+        },
+        "title": {
+          "accepts": "string",
+          "description": "",
+          "default": ""
+        },
+        "target": {
+          "accepts": "string",
+          "description": "",
+          "default": "_blank"
+        },
+        "text-decoration": {
+          "accepts": "string",
+          "description": "",
+          "default": "none"
+        },
+        "vertical-align": {
+          "accepts": "enum(top,middle,bottom)",
+          "description": "",
+          "default": "middle"
+        }
+      }
+    },
+    "mj-navbar": {
+      "description": "Displays a navigation menu with an optional hamburger mode for mobile devices.",
+      "attributes": {
+        "align": {
+          "accepts": "left center right",
+          "description": "align content",
+          "default": "center"
+        },
+        "base-url": {
+          "accepts": "string",
+          "description": "base URL for child components",
+          "default": "null"
+        },
+        "hamburger": {
+          "accepts": "string",
+          "description": "activate the hamburger navigation on mobile if the value is hamburger",
+          "default": "null"
+        },
+        "ico-align": {
+          "accepts": "left center right",
+          "description": "hamburger icon alignment (hamburger=\"hamburger\" required)",
+          "default": "center"
+        },
+        "ico-open": {
+          "accepts": "string",
+          "description": "char code for a custom open icon, e.g. ASCII code decimal (hamburger=\"hamburger\" required)",
+          "default": "&#9776;"
+        },
+        "ico-close": {
+          "accepts": "string",
+          "description": "char code for a custom close icon, e.g. ASCII code decimal (hamburger=\"hamburger\" required)",
+          "default": "&#8855;"
+        },
+        "ico-color": {
+          "accepts": "CSS color formats",
+          "description": "hamburger icon color (hamburger=\"hamburger\" required)",
+          "default": "#000000"
+        },
+        "ico-font-size": {
+          "accepts": "px %",
+          "description": "hamburger icon size (hamburger=\"hamburger\" required)",
+          "default": "30px"
+        },
+        "ico-font-family": {
+          "accepts": "string",
+          "description": "hamburger icon font (hamburger=\"hamburger\" required)",
+          "default": "Ubuntu, Helvetica, Arial, sans-serif"
+        },
+        "ico-text-transform": {
+          "accepts": "string",
+          "description": "hamburger icon text transformation none capitalize uppercase lowercase (hamburger=\"hamburger\" required)",
+          "default": "uppercase"
+        },
+        "ico-padding": {
+          "accepts": "px %",
+          "description": "hamburger icon padding, supports up to 4 parameters (hamburger=\"hamburger\" required)",
+          "default": "10px"
+        },
+        "ico-padding-left": {
+          "accepts": "px %",
+          "description": "hamburger icon left padding (hamburger=\"hamburger\" required)",
+          "default": ""
+        },
+        "ico-padding-top": {
+          "accepts": "px %",
+          "description": "hamburger icon top padding (hamburger=\"hamburger\" required)",
+          "default": ""
+        },
+        "ico-padding-right": {
+          "accepts": "px %",
+          "description": "hamburger icon right padding (hamburger=\"hamburger\" required)",
+          "default": ""
+        },
+        "ico-padding-bottom": {
+          "accepts": "px %",
+          "description": "hamburger icon bottom padding (hamburger=\"hamburger\" required)",
+          "default": ""
+        },
+        "padding": {
+          "accepts": "px %",
+          "description": "navbar link padding, supports up to 4 parameters",
+          "default": "15px 10px"
+        },
+        "padding-left": {
+          "accepts": "px %",
+          "description": "left padding",
+          "default": ""
+        },
+        "padding-top": {
+          "accepts": "px %",
+          "description": "top padding",
+          "default": ""
+        },
+        "padding-right": {
+          "accepts": "px %",
+          "description": "right padding",
+          "default": ""
+        },
+        "padding-bottom": {
+          "accepts": "px %",
+          "description": "bottom padding",
+          "default": ""
+        },
+        "ico-text-decoration": {
+          "accepts": "string",
+          "description": "hamburger icon text decoration e.g. none underline overline line-through (hamburger=\"hamburger\" required)",
+          "default": "none"
+        },
+        "ico-line-height": {
+          "accepts": "px %",
+          "description": "hamburger icon line height (hamburger=\"hamburger\" required)",
+          "default": "30px"
+        },
+        "css-class": {
+          "accepts": "string",
+          "description": "class name, added to the root HTML element created",
+          "default": ""
+        },
+        "attribute": {
+          "accepts": "accepts",
+          "description": "description",
+          "default": "default value"
+        },
+        "---------------": {
+          "accepts": "-----------------",
+          "description": "------------------------------------------------------------",
+          "default": "--------------------------------------"
+        },
+        "color": {
+          "accepts": "CSS color formats",
+          "description": "text color",
+          "default": "#000000"
+        },
+        "font-family": {
+          "accepts": "string",
+          "description": "font",
+          "default": "Ubuntu, Helvetica, Arial, sans-serif"
+        },
+        "font-size": {
+          "accepts": "px",
+          "description": "text size",
+          "default": "13px"
+        },
+        "font-style": {
+          "accepts": "string",
+          "description": "CSS values, i.e. normal italic oblique",
+          "default": ""
+        },
+        "font-weight": {
+          "accepts": "string",
+          "description": "text thickness",
+          "default": ""
+        },
+        "href": {
+          "accepts": "string",
+          "description": "link to redirect to on click, in URL format",
+          "default": ""
+        },
+        "letter-spacing": {
+          "accepts": "px em",
+          "description": "letter-spacing",
+          "default": ""
+        },
+        "line-height": {
+          "accepts": "px %",
+          "description": "space between the lines",
+          "default": "22px"
+        },
+        "name": {
+          "accepts": "string",
+          "description": "specify the link name attribute",
+          "default": ""
+        },
+        "rel": {
+          "accepts": "string",
+          "description": "specify the rel attribute",
+          "default": ""
+        },
+        "target": {
+          "accepts": "string",
+          "description": "link target on click",
+          "default": ""
+        },
+        "text-decoration": {
+          "accepts": "string",
+          "description": "CSS values, i.e. underline overline none",
+          "default": "none"
+        },
+        "text-transform": {
+          "accepts": "string",
+          "description": "CSS values, i.e. capitalize uppercase lowercase none",
+          "default": "uppercase"
+        }
+      }
+    },
+    "mj-navbar-link": {
+      "description": "",
+      "attributes": {
+        "color": {
+          "accepts": "color",
+          "description": "",
+          "default": "#000000"
+        },
+        "font-family": {
+          "accepts": "string",
+          "description": "",
+          "default": "Ubuntu, Helvetica, Arial, sans-serif"
+        },
+        "font-size": {
+          "accepts": "unit(px)",
+          "description": "",
+          "default": "13px"
+        },
+        "font-style": {
+          "accepts": "string",
+          "description": "",
+          "default": ""
+        },
+        "font-weight": {
+          "accepts": "string",
+          "description": "",
+          "default": "normal"
+        },
+        "href": {
+          "accepts": "string",
+          "description": "",
+          "default": ""
+        },
+        "name": {
+          "accepts": "string",
+          "description": "",
+          "default": ""
+        },
+        "target": {
+          "accepts": "string",
+          "description": "",
+          "default": "_blank"
+        },
+        "rel": {
+          "accepts": "string",
+          "description": "",
+          "default": ""
+        },
+        "letter-spacing": {
+          "accepts": "unitWithNegative(px,em)",
+          "description": "",
+          "default": ""
+        },
+        "line-height": {
+          "accepts": "unit(px,%,)",
+          "description": "",
+          "default": "22px"
+        },
+        "padding-bottom": {
+          "accepts": "unit(px,%)",
+          "description": "",
+          "default": ""
+        },
+        "padding-left": {
+          "accepts": "unit(px,%)",
+          "description": "",
+          "default": ""
+        },
+        "padding-right": {
+          "accepts": "unit(px,%)",
+          "description": "",
+          "default": ""
+        },
+        "padding-top": {
+          "accepts": "unit(px,%)",
+          "description": "",
+          "default": ""
+        },
+        "padding": {
+          "accepts": "unit(px,%){1,4}",
+          "description": "",
+          "default": "15px 10px"
+        },
+        "text-decoration": {
+          "accepts": "string",
+          "description": "",
+          "default": "none"
+        },
+        "text-transform": {
+          "accepts": "string",
+          "description": "",
+          "default": "uppercase"
+        }
+      }
+    },
+    "mj-accordion": {
+      "description": "An interactive MJML component that stacks content in tabs, so the information is collapsed and only the titles are visible.",
+      "attributes": {
+        "container-background-color": {
+          "accepts": "CSS color formats",
+          "description": "background-color of the cell",
+          "default": ""
+        },
+        "border": {
+          "accepts": "string",
+          "description": "CSS border format. affects each horizontal border in the accordion except the top one",
+          "default": "2px solid black"
+        },
+        "font-family": {
+          "accepts": "string",
+          "description": "font family",
+          "default": "Ubuntu, Helvetica, Arial, sans-serif"
+        },
+        "icon-align": {
+          "accepts": "top middle bottom",
+          "description": "icon alignment",
+          "default": "middle"
+        },
+        "icon-width": {
+          "accepts": "px %",
+          "description": "icon height",
+          "default": "32px"
+        },
+        "icon-height": {
+          "accepts": "px %",
+          "description": "icon width",
+          "default": "32px"
+        },
+        "icon-wrapped-url": {
+          "accepts": "string",
+          "description": "icon when accordion is wrapped",
+          "default": "https://i.imgur.com/bIXv1bk.png"
+        },
+        "icon-wrapped-alt": {
+          "accepts": "string",
+          "description": "alt text when accordion is wrapped",
+          "default": "+"
+        },
+        "icon-unwrapped-url": {
+          "accepts": "string",
+          "description": "icon when accordion is unwrapped",
+          "default": "https://i.imgur.com/w4uTygT.png"
+        },
+        "icon-unwrapped-alt": {
+          "accepts": "string",
+          "description": "alt text when accordion is unwrapped",
+          "default": "-"
+        },
+        "icon-position": {
+          "accepts": "left right",
+          "description": "postion of icon",
+          "default": "right"
+        },
+        "padding-bottom": {
+          "accepts": "px %",
+          "description": "accordion text bottom padding",
+          "default": ""
+        },
+        "padding-left": {
+          "accepts": "px %",
+          "description": "accordion text left padding",
+          "default": ""
+        },
+        "padding-right": {
+          "accepts": "px %",
+          "description": "accordion text right padding",
+          "default": ""
+        },
+        "padding-top": {
+          "accepts": "px %",
+          "description": "accordion text top padding",
+          "default": ""
+        },
+        "padding": {
+          "accepts": "px %",
+          "description": "accordion text padding, supports up to 4 parameters",
+          "default": "16px"
+        },
+        "css-class": {
+          "accepts": "string",
+          "description": "class name, added to the root HTML element created",
+          "default": ""
+        },
+        "attribute": {
+          "accepts": "accepts",
+          "description": "description",
+          "default": "default value"
+        },
+        "------------------": {
+          "accepts": "-----------------------",
+          "description": "-----------------------------------------------------------------------------------------",
+          "default": "-------------"
+        },
+        "background-color": {
+          "accepts": "CSS color formats",
+          "description": "background color",
+          "default": ""
+        },
+        "----------------": {
+          "accepts": "-----------------",
+          "description": "---------------------------------------------------",
+          "default": "-------------"
+        },
+        "color": {
+          "accepts": "CSS color formats",
+          "description": "text color",
+          "default": ""
+        },
+        "font-size": {
+          "accepts": "px",
+          "description": "font size",
+          "default": "13px"
+        },
+        "font-weight": {
+          "accepts": "string",
+          "description": "text thickness",
+          "default": ""
+        },
+        "letter-spacing": {
+          "accepts": "px em",
+          "description": "letter spacing",
+          "default": ""
+        },
+        "line-height": {
+          "accepts": "px %",
+          "description": "space between the lines",
+          "default": "1"
+        }
+      }
+    },
+    "mj-accordion-element": {
+      "description": "",
+      "attributes": {
+        "background-color": {
+          "accepts": "color",
+          "description": "",
+          "default": ""
+        },
+        "border": {
+          "accepts": "string",
+          "description": "",
+          "default": ""
+        },
+        "font-family": {
+          "accepts": "string",
+          "description": "",
+          "default": ""
+        },
+        "icon-align": {
+          "accepts": "enum(top,middle,bottom)",
+          "description": "",
+          "default": ""
+        },
+        "icon-width": {
+          "accepts": "unit(px,%)",
+          "description": "",
+          "default": ""
+        },
+        "icon-height": {
+          "accepts": "unit(px,%)",
+          "description": "",
+          "default": ""
+        },
+        "icon-wrapped-url": {
+          "accepts": "string",
+          "description": "",
+          "default": ""
+        },
+        "icon-wrapped-alt": {
+          "accepts": "string",
+          "description": "",
+          "default": ""
+        },
+        "icon-unwrapped-url": {
+          "accepts": "string",
+          "description": "",
+          "default": ""
+        },
+        "icon-unwrapped-alt": {
+          "accepts": "string",
+          "description": "",
+          "default": ""
+        },
+        "icon-position": {
+          "accepts": "enum(left,right)",
+          "description": "",
+          "default": ""
+        }
+      }
+    },
+    "mj-accordion-text": {
+      "description": "",
+      "attributes": {
+        "background-color": {
+          "accepts": "color",
+          "description": "",
+          "default": ""
+        },
+        "font-size": {
+          "accepts": "unit(px)",
+          "description": "",
+          "default": "13px"
+        },
+        "font-family": {
+          "accepts": "string",
+          "description": "",
+          "default": ""
+        },
+        "font-weight": {
+          "accepts": "string",
+          "description": "",
+          "default": ""
+        },
+        "letter-spacing": {
+          "accepts": "unitWithNegative(px,em)",
+          "description": "",
+          "default": ""
+        },
+        "line-height": {
+          "accepts": "unit(px,%,)",
+          "description": "",
+          "default": "1"
+        },
+        "color": {
+          "accepts": "color",
+          "description": "",
+          "default": ""
+        },
+        "padding-bottom": {
+          "accepts": "unit(px,%)",
+          "description": "",
+          "default": ""
+        },
+        "padding-left": {
+          "accepts": "unit(px,%)",
+          "description": "",
+          "default": ""
+        },
+        "padding-right": {
+          "accepts": "unit(px,%)",
+          "description": "",
+          "default": ""
+        },
+        "padding-top": {
+          "accepts": "unit(px,%)",
+          "description": "",
+          "default": ""
+        },
+        "padding": {
+          "accepts": "unit(px,%){1,4}",
+          "description": "",
+          "default": "16px"
+        }
+      }
+    },
+    "mj-accordion-title": {
+      "description": "",
+      "attributes": {
+        "background-color": {
+          "accepts": "color",
+          "description": "",
+          "default": ""
+        },
+        "color": {
+          "accepts": "color",
+          "description": "",
+          "default": ""
+        },
+        "font-size": {
+          "accepts": "unit(px)",
+          "description": "",
+          "default": "13px"
+        },
+        "font-family": {
+          "accepts": "string",
+          "description": "",
+          "default": ""
+        },
+        "font-weight": {
+          "accepts": "string",
+          "description": "",
+          "default": ""
+        },
+        "padding-bottom": {
+          "accepts": "unit(px,%)",
+          "description": "",
+          "default": ""
+        },
+        "padding-left": {
+          "accepts": "unit(px,%)",
+          "description": "",
+          "default": ""
+        },
+        "padding-right": {
+          "accepts": "unit(px,%)",
+          "description": "",
+          "default": ""
+        },
+        "padding-top": {
+          "accepts": "unit(px,%)",
+          "description": "",
+          "default": ""
+        },
+        "padding": {
+          "accepts": "unit(px,%){1,4}",
+          "description": "",
+          "default": "16px"
+        }
+      }
+    },
+    "mj-carousel": {
+      "description": "Displays a gallery of images or \"carousel\". Readers can interact by hovering and clicking on thumbnails depending on the email client they use.",
+      "attributes": {
+        "align": {
+          "accepts": "left center right",
+          "description": "horizontal alignment",
+          "default": "center"
+        },
+        "border-radius": {
+          "accepts": "px %",
+          "description": "border radius of the main image",
+          "default": "6px"
+        },
+        "container-background-color": {
+          "accepts": "CSS color formats",
+          "description": "column background color",
+          "default": ""
+        },
+        "icon-width": {
+          "accepts": "px %",
+          "description": "width of the icons on left and right of the main image",
+          "default": "44px"
+        },
+        "left-icon": {
+          "accepts": "string",
+          "description": "icon on the left of the main image",
+          "default": "https://i.imgur.com/xTh3hln.png"
+        },
+        "padding": {
+          "accepts": "px %",
+          "description": "carousel padding, supports up to 4 parameters",
+          "default": ""
+        },
+        "padding-top": {
+          "accepts": "px %",
+          "description": "carousel top padding",
+          "default": ""
+        },
+        "padding-bottom": {
+          "accepts": "px %",
+          "description": "carousel bottom padding",
+          "default": ""
+        },
+        "padding-left": {
+          "accepts": "px %",
+          "description": "carousel left padding",
+          "default": ""
+        },
+        "padding-right": {
+          "accepts": "px %",
+          "description": "carousel right padding",
+          "default": ""
+        },
+        "right-icon": {
+          "accepts": "string",
+          "description": "icon on the right of the main image",
+          "default": "https://i.imgur.com/os7o9kz.png"
+        },
+        "thumbnails": {
+          "accepts": "visible hidden supported",
+          "description": "display the thumbnails",
+          "default": "hidden"
+        },
+        "tb-border": {
+          "accepts": "string",
+          "description": "CSS border format",
+          "default": "2px solid transparent"
+        },
+        "tb-border-radius": {
+          "accepts": "px %",
+          "description": "border radius of the thumbnail",
+          "default": "6px"
+        },
+        "tb-hover-border-color": {
+          "accepts": "CSS color formats",
+          "description": "border color of the hovered thumbnail",
+          "default": "#fead0d"
+        },
+        "tb-selected-border-color": {
+          "accepts": "CSS color formats",
+          "description": "border color of the selected thumbnail",
+          "default": "#ccc"
+        },
+        "tb-width": {
+          "accepts": "px %",
+          "description": "thumbnail width",
+          "default": ""
+        },
+        "css-class": {
+          "accepts": "string",
+          "description": "class name, added to the root HTML element created",
+          "default": ""
+        },
+        "attribute": {
+          "accepts": "accepts",
+          "description": "description",
+          "default": "default value"
+        },
+        "----------------": {
+          "accepts": "--------",
+          "description": "--------------------------------------------------",
+          "default": "-------------"
+        },
+        "alt": {
+          "accepts": "string",
+          "description": "image description",
+          "default": "''"
+        },
+        "href": {
+          "accepts": "string",
+          "description": "link to redirect to on click, URL format",
+          "default": ""
+        },
+        "rel": {
+          "accepts": "string",
+          "description": "specify the rel attribute",
+          "default": ""
+        },
+        "src": {
+          "accepts": "string",
+          "description": "URL format",
+          "default": ""
+        },
+        "target": {
+          "accepts": "string",
+          "description": "link target on click",
+          "default": "_blank"
+        },
+        "thumbnails-src": {
+          "accepts": "string",
+          "description": "specify a different thumbnail image in URL format",
+          "default": ""
+        },
+        "title": {
+          "accepts": "string",
+          "description": "tooltip & accessibility",
+          "default": ""
+        }
+      }
+    },
+    "mj-carousel-image": {
+      "description": "",
+      "attributes": {
+        "alt": {
+          "accepts": "string",
+          "description": "",
+          "default": ""
+        },
+        "href": {
+          "accepts": "string",
+          "description": "",
+          "default": ""
+        },
+        "rel": {
+          "accepts": "string",
+          "description": "",
+          "default": ""
+        },
+        "target": {
+          "accepts": "string",
+          "description": "",
+          "default": "_blank"
+        },
+        "title": {
+          "accepts": "string",
+          "description": "",
+          "default": ""
+        },
+        "src": {
+          "accepts": "string",
+          "description": "",
+          "default": ""
+        },
+        "thumbnails-src": {
+          "accepts": "string",
+          "description": "",
+          "default": ""
+        },
+        "border-radius": {
+          "accepts": "unit(px,%){1,4}",
+          "description": "",
+          "default": ""
+        },
+        "tb-border": {
+          "accepts": "string",
+          "description": "",
+          "default": ""
+        },
+        "tb-border-radius": {
+          "accepts": "unit(px,%){1,4}",
+          "description": "",
+          "default": ""
+        }
+      }
+    },
+    "mjml": {
+      "description": "Root tag for an MJML document.",
+      "attributes": {}
+    }
+  }
+}

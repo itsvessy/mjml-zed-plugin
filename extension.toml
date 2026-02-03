@@ -1,0 +1,16 @@
+id = "mjml"
+name = "MJML Zed Plugin"
+version = "0.0.1"
+schema_version = 1
+description = "MJML language support for Zed: formatting, validation, docs, and preview."
+authors = ["Vessy Stroumsky (itsvessy)"]
+license = "MIT"
+repository = ""
+
+[language_servers.mjml]
+name = "MJML Language Server"
+languages = ["MJML"]
+
+[grammars.mjml]
+repository = "https://github.com/itsvessy/tree-sitter-mjml.git"
+rev = "504cc0366d97d9812324e257e326db5dbf44e707"

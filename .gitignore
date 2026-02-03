@@ -1,0 +1,24 @@
+# OS
+.DS_Store
+
+# Rust
+/target/
+**/target/
+
+# Node
+node_modules/
+**/node_modules/
+
+# Zed build artifacts
+/extension.wasm
+/grammars/
+
+# npm
+npm-debug.log*
+
+# Misc
+*.log
+
+# Local env
+.env
+.env.*

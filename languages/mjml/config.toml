@@ -1,0 +1,9 @@
+name = "MJML"
+grammar = "mjml"
+language_servers = ["mjml"]
+
+path_suffixes = ["mjml", "mjml.html"]
+
+block_comments = ["<!--", "-->"]
+
+# TODO: add language server settings once LSP is implemented
